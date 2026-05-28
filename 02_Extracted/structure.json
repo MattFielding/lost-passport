@@ -1,0 +1,38 @@
+{
+  "source": "Apply for a Replacement Travel Document.pdf",
+  "page_count": 6,
+  "pages": [
+    {
+      "page": 1,
+      "chars": 9,
+      "headings": []
+    },
+    {
+      "page": 2,
+      "chars": 2058,
+      "headings": []
+    },
+    {
+      "page": 3,
+      "chars": 3,
+      "headings": []
+    },
+    {
+      "page": 4,
+      "chars": 11,
+      "headings": []
+    },
+    {
+      "page": 5,
+      "chars": 2469,
+      "headings": []
+    },
+    {
+      "page": 6,
+      "chars": 2004,
+      "headings": []
+    }
+  ],
+  "form_fields": [],
+  "headings": []
+}
